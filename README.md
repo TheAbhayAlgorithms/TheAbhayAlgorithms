@@ -1,5 +1,5 @@
 <h3 align="left">Connect with me:</h3>
-<h3 align="left">Reach me through: imabbhhhay@gmail.com</h3>
+<h3 align="left">Reach me through: imabbhhhay@gmail.com</h3>[Email](mailto:hello@abhayraj.dev)
 <h3 align="left">Know about me: <a href="https://www.abhayrajsingh.in/resume.pdf" target="blank">resume</h3>
 
 <p align="left">

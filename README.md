@@ -1,6 +1,6 @@
 <h3 align="left">Connect with me:</h3>
 <h3 align="left">Reach me through: imabbhhhay@gmail.com</h3>
-<h3 align="left">Know about me: https://www.abhayrajsingh.in/resume.pdf</h3>
+<h3 align="left">Know about me: <a href="https://www.abhayrajsingh.in/resume.pdf" target="blank">resume</h3>
 
 <p align="left">
 <a href="https://linkedin.com/in/abhayrajsinghpy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhayrajsinghpy" height="30" width="40" /></a>

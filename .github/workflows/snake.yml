@@ -20,6 +20,11 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Remove progress bar
+        run: |
+          sed -i -E 's/(viewBox="-16 -32 [0-9]+ )192"/\1160"/; s/height="192"/height="160"/' dist/*.svg
+          head -c 200 dist/github-contribution-grid-snake.svg
+
       - name: Publish to output branch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

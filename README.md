@@ -14,15 +14,6 @@
 </p>
 
 <hr />
-
-<h2>Snake eating my contribution 🐍</h2>
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheAbhayAlgorithms/TheAbhayAlgorithms/output/github-contribution-grid-snake-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="https://raw.githubusercontent.com/TheAbhayAlgorithms/TheAbhayAlgorithms/output/github-contribution-grid-snake.svg?v=2" />
-    <img src="https://raw.githubusercontent.com/TheAbhayAlgorithms/TheAbhayAlgorithms/output/github-contribution-grid-snake.svg?v=2" alt="github-snake" />
-  </picture>
-</p>
 <hr />
 
 <h3 align="left">Connect with me:</h3>

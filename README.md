@@ -3,12 +3,12 @@
 </h1>
 <h2>Tech Stack</h2>
 <p>
-<a href="https://skillicons.dev"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cpython%2Cjava%2Cts%2Cpostgres&theme=dark" />
-<source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="https://skillicons.dev/icons?i=git%2Cpython%2Cjava%2Cts%2Cpostgres&theme=light" />
-<img src="https://skillicons.dev/icons?i=git%2Cpython%2Cjava%2Cts%2Cpostgres&theme=light" alt="Git, Python, Java, TypeScript and PostgreSQL" /></picture></a>
+
+[![My Skills](https://skillicons.dev/icons?i=git,python,java,ts,postgres&theme=light)](https://skillicons.dev)
+
 </p>
 <hr/>
+
 <h3 align="left">Connect with me:</h3>
 <hr/>
 <p align="left">

@@ -1,6 +1,3 @@
-<h1>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+There!+👋;I'm+Abhay!&center=false&vCenter=true&font=Anton&size=40&width=330&height=80&color=808080&pause=1000" alt="Hi There, I'm Abhay" align="middle" /></a>
-</h1>
 <h2>Tech Stack</h2>
 <p>
 

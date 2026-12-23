@@ -1,7 +1,3 @@
-# Abhay Raj Singh (`TheAbhayAlgorithms`)
-
-GitHub profile README for Abhay Raj Singh — MCA student at Manipal Institute of Technology and Full-Stack Developer moving toward AI engineering.
-
 ## Tech Stack
 
 [![My Skills](https://skillicons.dev/icons?i=git,python,java,ts,postgres&theme=light)](https://skillicons.dev)
